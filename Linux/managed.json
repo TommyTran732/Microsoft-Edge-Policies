@@ -52,7 +52,7 @@
     "EdgeWorkspacesEnabled": false,
     "EdgeSafeHostingExtensionEnabled": false,
     "AIGenThemesEnabled": false,
-    "BasicAuthOverHttpEnable": false,
+    "BasicAuthOverHttpEnabled": false,
     "AdditionalDnsQueryTypesEnabled": true,
     "AccessibilityImageLabelsEnabled": false,
     "AddressBarTrendingSuggestEnabled": false,
@@ -69,6 +69,7 @@
     "AutofillCreditCardEnabled": false,
     "AutofillMembershipsEnabled": false,
     "BlockThirdPartyCookies": true,
+    "BlueprintGWAAvailability": 0,
     "BrowserCodeIntegritySetting": 2,
     "BrowserNetworkTimeQueriesEnabled": false,
     "BrowserSignin": 0,
@@ -76,12 +77,18 @@
     "ConfigureOnlineTextToSpeech": false,
     "ConfigureShare": 1,
     "CopilotAddressBarSuggestionsEnabled": false,
+    "CopilotBrowserUseAllowList": [],
+    "CopilotBrowserUseBlockList": [
+        "*"
+    ],
     "CopilotCoworkToolActionsEnabled": false,
     "CopilotNewTabPageEnabled": false,
     "DefaultBrowserSettingsCampaignEnabled": false,
     "DefaultSensorsSetting": 2,
     "DefaultSerialGuardSetting": 2,
     "ClearCachedImagesAndFilesOnExit": true,
+    "ComponentUpdatesEnabled": true,
+    "ComponentUpdatesMode": 0,
     "ConfigureDoNotTrack": true,
     "DefaultShareAdditionalOSRegionSetting": 2,
     "DiagnosticData": 0,
@@ -147,6 +154,12 @@
     "RelatedMatchesCloudServiceEnabled": false,
     "ResolveNavigationErrorsUseWebService": false,
     "RestrictCoreSharingOnRenderer": true,
+    "RemixAvailability": 0,
+    "RemixBulkExtractionAllowed": false,
+    "RemixCustomRemixesAllowed": false,
+    "RemixDomainBlocklist": [
+        "*"
+    ],
     "ScarewareBlockerSendDetectedSitesToSmartScreenEnabled": true,
     "ScarewareBlockerBlocksDetectedSitesEnabled": true,
     "SearchSuggestEnabled": false,
@@ -176,5 +189,6 @@
     "UploadFromPhoneEnabled": false,
     "WebRtcLocalhostIpHandling": "DisableNonProxiedUdp",
     "VisualSearchEnabled": false,
-    "WalletDonationEnabled": false
+    "WalletDonationEnabled": false,
+    "XSLTEnabled": false
 }
