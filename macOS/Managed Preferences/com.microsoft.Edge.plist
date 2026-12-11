@@ -104,7 +104,7 @@
         <false />
         <key>AIGenThemesEnabled</key>
         <false />
-        <key>BasicAuthOverHttpEnable</key>
+        <key>BasicAuthOverHttpEnabled</key>
         <false />
         <key>AdditionalDnsQueryTypesEnabled</key>
         <true />
@@ -138,6 +138,8 @@
         <false />
         <key>BlockThirdPartyCookies</key>
         <true />
+        <key>BlueprintGWAAvailability</key>
+        <integer>0</integer>
         <key>BrowserCodeIntegritySetting</key>
         <integer>2</integer>
         <key>BrowserNetworkTimeQueriesEnabled</key>
@@ -152,6 +154,13 @@
         <integer>1</integer>
         <key>CopilotAddressBarSuggestionsEnabled</key>
         <false />
+        <key>CopilotBrowserUseAllowList</key>
+        <array>
+        </array>
+        <key>CopilotBrowserUseBlockList</key>
+        <array>
+            <string>*</string>
+        </array>
         <key>CopilotCoworkToolActionsEnabled</key>
         <false />
         <key>CopilotNewTabPageEnabled</key>
@@ -164,6 +173,10 @@
         <integer>2</integer>
         <key>ClearCachedImagesAndFilesOnExit</key>
         <true />
+        <key>ComponentUpdatesEnabled</key>
+        <true />
+        <key>ComponentUpdatesMode</key>
+        <integer>0</integer>
         <key>ConfigureDoNotTrack</key>
         <true />
         <key>DefaultShareAdditionalOSRegionSetting</key>
@@ -290,6 +303,16 @@
         <false />
         <key>RestrictCoreSharingOnRenderer</key>
         <false />
+        <key>RemixAvailability"</key>
+        <integer>0</integer>
+        <key>RemixBulkExtractionAllowed"</key>
+        <false />
+        <key>RemixCustomRemixesAllowed"</key>
+        <false />
+        <key>RemixDomainBlocklist"</key>
+        <array>
+            <string>*</string>
+        </array>
         <key>ShareBrowsingHistoryWithCopilotSearchAllowed</key>
         <false />
         <key>SearchSuggestEnabled</key>
@@ -338,6 +361,8 @@
         <key>VisualSearchEnabled</key>
         <false />
         <key>WalletDonationEnabled</key>
+        <false />
+        <key>XSLTEnabled</key>
         <false />
     </dict>
 </plist>
